@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parmak Sayma ve Balon Oyunu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- MediaPipe Tasks Vision -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision/vision_bundle.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Parmak Sayma Oyunu 🎈</h1>
+            <p>Kameraya parmaklarını göster, balonları patlat veya yenilerini çıkar!</p>
+        </header>
+
+        <main>
+            <div id="video-container">
+                <video id="webcam" autoplay playsinline style="display: none;"></video>
+                <canvas id="output_canvas"></canvas>
+                
+                <div id="count-display" class="glass-panel">
+                    <span class="label">Parmak Sayısı:</span>
+                    <span id="finger-count">0</span>
+                </div>
+            </div>
+
+            <div id="status-panel" class="glass-panel">
+                <p id="status">Kamera hazırlanıyor...</p>
+                <button id="start-btn" class="btn disabled">Başlat</button>
+            </div>
+        </main>
+
+        <div id="loading-overlay">
+            <div class="loader"></div>
+            <p>Modeller yükleniyor, lütfen bekle...</p>
+        </div>
+    </div>
+
+    <script src="script.js" type="module"></script>
+</body>
+</html>

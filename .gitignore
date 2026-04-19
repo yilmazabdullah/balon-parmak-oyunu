@@ -1,0 +1,15 @@
+# OS specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+
+# Local server / environment
+node_modules/
+.env
+
+# Project specific
+balloon.png
